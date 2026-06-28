@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, eu sou um Desenvolvedor Back-End em formação 👋
 
-<!--
-**Noname191022/Noname191022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de **Sistemas de Informação na Fametro** e um entusiasta do desenvolvimento de software, com forte foco no ecossistema **Java**. Construí minha base prática arquitetando e desenvolvendo o Back-End para projetos em feiras de programação universitárias, sempre focado em criar lógicas eficientes e estruturadas.
 
-Here are some ideas to get you started:
+### 🎯 Meu Momento Atual
+*   Aprofundando conhecimentos em **Java**, Orientação a Objetos e boas práticas de desenvolvimento de software.
+*   Buscando minha primeira oportunidade de **Estágio** para acelerar meu crescimento técnico.
+*   Disponível para atuar como **Freelancer**, ajudando a tirar projetos do papel através da estruturação de sistemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tecnologias e Ferramentas
+*   **Linguagens:** Java
+*   **Foco Prático:** Desenvolvimento Back-End, Lógica de Programação, Estruturas de Dados
+*   **Aprendizado Contínuo:** Explorando bibliotecas, banco de dados e arquitetura de sistemas
+
+### 🚀 Experiência Prática
+Durante minha trajetória acadêmica, assumi a responsabilidade de estruturar o Back-End de projetos apresentados em feiras de tecnologia. Esse ambiente dinâmico me ensinou a trabalhar sob pressão, colaborar em equipe e focar na entrega de aplicações funcionais e bem integradas.
+
+### 📫 Como me encontrar
+*   **E-mail:** [lucasmesquitarage92@outlook.com]
+*   **LinkedIn:** [www.linkedin.com/in/lucas-rage-575157378]
+
+---
+*💡 Dica: Explore meus repositórios abaixo para analisar o código e a evolução dos projetos que desenvolvi durante as feiras acadêmicas.*
